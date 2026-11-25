@@ -1,6 +1,6 @@
 {
   "name": "markdown-logic",
-  "version": "0.3.6",
+  "version": "0.3.7",
   "description": "Create, revise and share Markdown documents with your AI assistant, and render polished PDFs, DOCX and more. In Agent Workspaces, coordinate assignments and subtasks, track progress, review evidence and link work to requirements.",
   "author": {
     "name": "Markdown Logic",
@@ -17,7 +17,12 @@
     "tasks",
     "requirements"
   ],
-  "mcpServers": "./.mcp.json",
+  "mcpServers": {
+    "markdown-logic": {
+      "type": "http",
+      "url": "https://mcp.markdownlogic.com"
+    }
+  },
   "icon": "./assets/icon.svg",
   "privacyPolicyUrl": "https://app.markdownlogic.com/privacy"
 }
