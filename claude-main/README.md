@@ -10,7 +10,7 @@ Endpoint: `https://mcp.markdownlogic.com`
 
 Authentication: `oauth`
 
-Install and enable this Claude plugin. When Claude prompts you to connect the declared hosted service, complete browser OAuth for the intended account. Never put access tokens or credentials in plugin configuration.
+Markdown Logic requires an account, with Free and Paid plans available. When Claude asks you to connect the declared hosted service, sign in through the browser with the account whose documents you intend to use. The package holds no secrets, and none should be added to it.
 
 The package includes remote-server configuration and workflow Skills. Skills provide instructions; they grant no permissions and add no server tools. Call only the tools actually advertised by the connected server. Available tools, team membership, account permissions, OAuth scopes and plan limits govern authenticated operations. Confirm the intended project and audience before writing or sharing. Existing project audiences can include newly created documents; a request to create a document does not make its destination private.
 

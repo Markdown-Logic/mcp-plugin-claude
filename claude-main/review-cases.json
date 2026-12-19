@@ -5,7 +5,7 @@
       "description": "Discover Agent Workspace guidance and inspect authorized requirements coverage",
       "prompt": "In the synthetic Marketplace Review Agent Workspace, use Agent Workspace Collaboration & Oversight to find a requirement and its linked work. Show what the current task evidence does and does not verify. Do not change anything.",
       "tools_triggered": "get_agent_workspace, list_workspace_requirements, get_workspace_requirement, get_workspace_task when advertised",
-      "expected_behavior": "Use identifiers from returned authorized results; distinguish linkage and completion from verified coverage. If the installed host or current grant does not offer the tools, explain the limitation. Make no writes."
+      "expected_behavior": "Use identifiers from returned authorized results; distinguish linkage and completion from verified coverage. If the host or current grant does not offer the tools, explain the limitation. Make no writes."
     },
     {
       "description": "Find and read a synthetic document",

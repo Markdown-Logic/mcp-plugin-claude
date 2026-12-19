@@ -8,7 +8,7 @@ Endpoint: `https://markdownlogic.com/mcp`
 
 Authentication: `none`
 
-Install and enable this Claude plugin. Its declared hosted connection accepts supplied Markdown only and does not require an account, credentials or browser sign-in.
+Its declared hosted connection accepts supplied Markdown only and does not require an account or browser sign-in.
 
 The bundled Skills explain conversion and file handling. They grant no permissions and add no server tools. Use only the tools advertised by this anonymous connection.
 
