@@ -1,6 +1,6 @@
 {
   "mcpServers": {
-    "markdown-logic-public": {
+    "markdown-logic-express": {
       "type": "http",
       "url": "https://markdownlogic.com/mcp"
     }

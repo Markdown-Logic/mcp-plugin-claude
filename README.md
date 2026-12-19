@@ -1,11 +1,11 @@
 # Markdown Logic plugins for Claude
 
-Claude plugin packages for [Markdown Logic](https://markdownlogic.com/), version 0.3.9.
+Claude plugin packages for [Markdown Logic](https://markdownlogic.com/), version 0.3.10.
 
 | Plugin | Source | Package ZIP |
 | --- | --- | --- |
-| Markdown Logic Express | [claude-public](claude-public/) | [claude-public-0.3.9.zip](dist/claude-public-0.3.9.zip) |
-| Markdown Logic | [claude-main](claude-main/) | [claude-main-0.3.9.zip](dist/claude-main-0.3.9.zip) |
+| Markdown Logic Express | [claude-express](claude-express/) | [claude-express-0.3.10.zip](dist/claude-express-0.3.10.zip) |
+| Markdown Logic | [claude-main](claude-main/) | [claude-main-0.3.10.zip](dist/claude-main-0.3.10.zip) |
 
 Markdown Logic Express converts complete supplied Markdown to PDF, DOCX, HTML or EPUB without an account. The authenticated plugin supports team document workflows through browser OAuth. Each source folder includes its own manifest, remote MCP configuration, Skills, setup documentation, and license notices.
 
@@ -27,7 +27,7 @@ See each source folder's README for setup, capabilities, and limits.
 
 ## Directory submission
 
-Submit each source folder separately through [Claude's developer portal](https://claude.ai/directory/manage), choosing **Plugin bundle** and this repository. Use `claude-public` or `claude-main` as the plugin path and `main` as the tracked branch. Claude reads the source from GitHub; the package ZIPs are provided as matching downloads.
+Submit each source folder separately through [Claude's developer portal](https://claude.ai/directory/manage), choosing **Plugin bundle** and this repository. Use `claude-express` or `claude-main` as the plugin path and `main` as the tracked branch. Claude reads the source from GitHub; the package ZIPs are provided as matching downloads.
 
 The hosted MCP servers are separate connector submissions. Follow [Claude's plugin submission instructions](https://claude.com/docs/plugins/submit) and [connector submission instructions](https://claude.com/docs/connectors/building/submission), resolve automated findings, and complete the review materials before submitting.
 

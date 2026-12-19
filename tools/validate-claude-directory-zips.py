@@ -9,10 +9,10 @@ from zipfile import ZIP_DEFLATED, ZipFile, ZipInfo
 
 PACKAGES = {
     'claude-main': ('markdown-logic', 'https://mcp.markdownlogic.com'),
-    'claude-public': ('markdown-logic-public', 'https://markdownlogic.com/mcp'),
+    'claude-express': ('markdown-logic-express', 'https://markdownlogic.com/mcp'),
 }
 ROOT = Path(__file__).resolve().parent.parent
-VERSION = '0.3.9'
+VERSION = '0.3.10'
 
 def check(package, archive, expected):
     name, url = PACKAGES[package]

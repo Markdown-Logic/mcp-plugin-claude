@@ -1,6 +1,6 @@
 {
-  "name": "markdown-logic-public",
-  "version": "0.3.9",
+  "name": "markdown-logic-express",
+  "version": "0.3.10",
   "description": "Markdown Logic Express gives your AI assistant Markdown Logic's formatting and conversion services: turn Markdown you supply into polished PDF, DOCX, HTML or EPUB files. No account needed.",
   "author": {
     "name": "Markdown Logic",
@@ -15,7 +15,7 @@
     "mcp"
   ],
   "mcpServers": {
-    "markdown-logic-public": {
+    "markdown-logic-express": {
       "type": "http",
       "url": "https://markdownlogic.com/mcp"
     }
