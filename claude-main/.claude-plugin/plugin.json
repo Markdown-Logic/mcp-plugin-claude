@@ -1,6 +1,6 @@
 {
   "name": "markdown-logic",
-  "version": "0.3.10",
+  "version": "0.3.12",
   "description": "Create, revise and share Markdown documents with your AI assistant, and render polished PDFs, DOCX and more. In Agent Workspaces, coordinate assignments and subtasks, track progress, review evidence and link work to requirements. Markdown Logic requires an account, with Free and Paid plans available.",
   "author": {
     "name": "Markdown Logic",
@@ -24,5 +24,8 @@
     }
   },
   "icon": "./assets/icon.svg",
-  "privacyPolicyUrl": "https://app.markdownlogic.com/privacy"
+  "privacyPolicyUrl": "https://app.markdownlogic.com/privacy",
+  "documentationUrl": "https://markdownlogic.com/help/en/",
+  "supportUrl": "https://markdownlogic.com/help/en/connect-an-ai-assistant.html",
+  "termsOfServiceUrl": "https://markdownlogic.com/terms"
 }

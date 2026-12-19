@@ -12,7 +12,7 @@ PACKAGES = {
     'claude-express': ('markdown-logic-express', 'https://markdownlogic.com/mcp'),
 }
 ROOT = Path(__file__).resolve().parent.parent
-VERSION = '0.3.10'
+VERSION = '0.3.12'
 
 def check(package, archive, expected):
     name, url = PACKAGES[package]
