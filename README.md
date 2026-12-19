@@ -1,13 +1,13 @@
 # Markdown Logic plugins for Claude
 
-Claude plugin packages for [Markdown Logic](https://markdownlogic.com/), version 0.3.8.
+Claude plugin packages for [Markdown Logic](https://markdownlogic.com/), version 0.3.9.
 
 | Plugin | Source | Package ZIP |
 | --- | --- | --- |
-| Markdown Logic Public | [claude-public](claude-public/) | [claude-public-0.3.8.zip](dist/claude-public-0.3.8.zip) |
-| Markdown Logic | [claude-main](claude-main/) | [claude-main-0.3.8.zip](dist/claude-main-0.3.8.zip) |
+| Markdown Logic Express | [claude-public](claude-public/) | [claude-public-0.3.9.zip](dist/claude-public-0.3.9.zip) |
+| Markdown Logic | [claude-main](claude-main/) | [claude-main-0.3.9.zip](dist/claude-main-0.3.9.zip) |
 
-The public plugin converts complete supplied Markdown to PDF, DOCX, HTML or EPUB without an account. The authenticated plugin supports team document workflows through browser OAuth. Each source folder includes its own manifest, remote MCP configuration, Skills, setup documentation, and license notices.
+Markdown Logic Express converts complete supplied Markdown to PDF, DOCX, HTML or EPUB without an account. The authenticated plugin supports team document workflows through browser OAuth. Each source folder includes its own manifest, remote MCP configuration, Skills, setup documentation, and license notices.
 
 Package ZIPs match the corresponding source folders. Verify downloads against [SHA256SUMS](dist/SHA256SUMS):
 
@@ -20,7 +20,7 @@ shasum -a 256 -c SHA256SUMS
 
 | Profile | MCP endpoint | Authentication |
 | --- | --- | --- |
-| Public | `https://markdownlogic.com/mcp` | None |
+| Express | `https://markdownlogic.com/mcp` | None |
 | Team documents | `https://mcp.markdownlogic.com` | Browser OAuth |
 
 See each source folder's README for setup, capabilities, and limits.
