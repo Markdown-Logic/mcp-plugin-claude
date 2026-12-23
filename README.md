@@ -1,11 +1,11 @@
 # Markdown Logic plugins for Claude
 
-Claude plugin packages for [Markdown Logic](https://markdownlogic.com/), version 0.3.12.
+Claude plugin packages for [Markdown Logic](https://markdownlogic.com/), version 0.3.14.
 
 | Plugin | Source | Package ZIP |
 | --- | --- | --- |
-| Markdown Logic Express | [claude-express](claude-express/) | [claude-express-0.3.12.zip](dist/claude-express-0.3.12.zip) |
-| Markdown Logic | [claude-main](claude-main/) | [claude-main-0.3.12.zip](dist/claude-main-0.3.12.zip) |
+| Markdown Logic Express | [claude-express](claude-express/) | [claude-express-0.3.14.zip](dist/claude-express-0.3.14.zip) |
+| Markdown Logic | [claude-main](claude-main/) | [claude-main-0.3.14.zip](dist/claude-main-0.3.14.zip) |
 
 Markdown Logic Express converts complete supplied Markdown to PDF, DOCX, HTML or EPUB without an account. The authenticated plugin supports team document workflows through browser OAuth. Each source folder includes its own manifest, remote MCP configuration, Skills, setup documentation, and license notices.
 
